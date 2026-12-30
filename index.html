@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LATIM | لاتيم</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial;background:#f3e6d3;color:#3b211b}
+header{background:#3b211b;color:#f3e6d3;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Georgia,serif;font-size:32px;letter-spacing:5px;color:#c49a65}
+nav a{color:#f3e6d3;text-decoration:none;margin:0 8px;font-size:13px}
+.hero{padding:75px 7%;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:linear-gradient(120deg,#f3e6d3,#e3c7a5)}
+.hero h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,75px);color:#3b211b;direction:ltr;text-align:right}
+.hero p{line-height:2;margin:20px 0;color:#806044}
+.btn{display:inline-block;background:#3b211b;color:#fff;padding:14px 25px;border-radius:30px;text-decoration:none}
+.hero-art{background:#5a3829;border-radius:48% 48% 12px 12px;min-height:320px;display:flex;align-items:center;justify-content:center;gap:10px;padding:20px}
+.pack{height:200px;width:100px;border-radius:9px 9px 18px 18px;background:#43271e;border:2px solid #c49a65;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#e9d1ad;box-shadow:5px 12px 20px #20120d}
+.pack:nth-child(2){background:#e9d6b9;color:#573b29}
+.pack:nth-child(3){background:#806044}
+.pack b{font-family:Georgia,serif;font-size:15px;letter-spacing:1px}
+.pack small{font-size:10px;margin-top:10px}
+section{padding:65px 7%;text-align:center}
+h2{font-family:Georgia,serif;font-size:34px;margin-bottom:12px}
+.sub{color:#806044;margin-bottom:35px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{background:#fffaf2;padding:18px;border-radius:15px;box-shadow:0 8px 25px #3b211b12}
+.product .bag{height:210px;border-radius:10px 10px 22px 22px;margin:0 auto 20px;width:125px;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#f5e6cf;box-shadow:5px 12px 20px #3b211b22}
+.product:nth-child(1) .bag{background:#49291e}
+.product:nth-child(2) .bag{background:#e6d2b2;color:#533b2c}
+.product:nth-child(3) .bag{background:#806044}
+.bag b{font-family:Georgia,serif;font-size:15px}
+.product p{font-size:13px;color:#806044;margin:12px}
+.bundle{background:#3b211b;color:#f3e6d3;padding:45px 20px;border-radius:20px}
+.bundle h2{color:#c49a65}
+.bundle p{line-height:2;margin:15px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.feature{padding:20px;background:#fffaf2;border-radius:12px}
+.feature span{font-size:30px}
+footer{background:#3b211b;color:#f3e6d3;text-align:center;padding:30px}
+footer strong{color:#c49a65;font-family:Georgia,serif;font-size:25px}
+@media(max-width:650px){
+ header{flex-direction:column;gap:12px}
+ .hero{grid-template-columns:1fr;text-align:center;padding:45px 6%}
+ .hero h1{text-align:center}
+ .hero-art{min-height:260px}
+ .pack{height:170px;width:85px}
+ .products{grid-template-columns:1fr}
+ .features{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">LATIM</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#products">منتجاتنا</a>
+<a href="#bundle">البكج</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>LATIM</h1>
+<h2>لحظاتك الحلوة تبدأ من هنا</h2>
+<p>ثلاث نكهات مميزة، تحضير سهل، ومذاق يضيف لمسات دافئة إلى يومك.</p>
+<a href="#bundle" class="btn">اكتشفي البكج</a>
+</div>
+<div class="hero-art">
+<div class="pack"><b>HOT<br>CHOCOLATE</b><small>LATIM</small></div>
+<div class="pack"><b>LATTE</b><small>LATIM</small></div>
+<div class="pack"><b>HAZELNUT<br>COFFEE</b><small>LATIM</small></div>
+</div>
+</div>
+
+<section id="products">
+<h2>نكهات LATIM</h2>
+<p class="sub">اختاري لحظتك المفضلة</p>
+<div class="products">
+<div class="product">
+<div class="bag"><b>HOT<br>CHOCOLATE</b><small>LATIM</small></div>
+<h3>هوت شوكلت</h3>
+<p>بودرة شوكولاتة جاهزة لتحضير كوب دافئ.</p>
+</div>
+<div class="product">
+<div class="bag"><b>LATTE</b><small>LATIM</small></div>
+<h3>لاتيه</h3>
+<p>لاتيه كريمي لتحضير مشروبك المفضل.</p>
+</div>
+<div class="product">
+<div class="bag"><b>HAZELNUT<br>COFFEE</b><small>LATIM</small></div>
+<h3>قهوة البندق</h3>
+<p>نكهة البندق مع القهوة في كوب واحد.</p>
+</div>
+</div>
+</section>
+
+<section id="bundle">
+<div class="bundle">
+<h2>THE LATIM BUNDLE</h2>
+<p>ثلاث نكهات في بكج واحد.<br>هوت شوكلت، لاتيه، وقهوة البندق.</p>
+<a href="#products" class="btn">اكتشفي المنتجات</a>
+</div>
+</section>
+
+<section>
+<h2>لماذا LATIM؟</h2>
+<p class="sub">لحظات بسيطة بطعم مختلف</p>
+<div class="features">
+<div class="feature"><span>☕</span><h3>تحضير سهل</h3><p>مشروباتك المفضلة بكل سهولة.</p></div>
+<div class="feature"><span>🤎</span><h3>ثلاث نكهات</h3><p>تنوع يناسب أوقاتك المختلفة.</p></div>
+<div class="feature"><span>✨</span><h3>لحظات دافئة</h3><p>استمتعي بكوبك في أي وقت.</p></div>
+</div>
+</section>
+
+<footer>
+<strong>LATIM</strong>
+<p>COFFEE • COCOA • MOMENTS</p>
+<p>© LATIM 2026</p>
+</footer>
+
+</body>
+</html>
